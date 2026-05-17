@@ -8,3 +8,10 @@ target/
 .settings/
 .classpath
 .project
+bin/
+target/
+bin/
+target/
+.settings/
+.classpath
+.project
