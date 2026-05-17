@@ -9,9 +9,9 @@ Programa solicita ao usuário 5 números inteiros, processa os números digitado
 1. Compile o programa
 2. Execute a classe principal: ProgramaVetor.java
 ## Exemplo de uso
-Entrada:
+- Entrada:
 1, 2, 3, 4, 5
-Saída:
+- Saída:
 Maior par: 4
 Menor ímpar: 1
 Soma: 15
