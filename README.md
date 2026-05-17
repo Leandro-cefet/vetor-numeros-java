@@ -1,22 +1,22 @@
-# Vetores
 # Vetor de Números em Java
 ## Descrição
-Programa que lê 5 números inteiros e realiza operações como:
+Programa solicita ao usuário 5 números, processa os números digitados e mostra:
 - Maior número par
 - Menor número ímpar
-- Soma e média
+- Soma dos números
+- Média entre os números
 ## Como executar
 1. Compile o programa
-2. Execute a classe principal
+2. Execute a classe principal: ProgramaVetor.java
 ## Exemplo de uso
 Entrada:
-5, 8, 3, 10, 7
+1, 2, 3, 4, 5
 Saída:
-Maior par: 10
-Menor ímpar: 3
-Soma: 33
-Média: 6.6
+Maior par: 4
+Menor ímpar: 1
+Soma: 15
+Média: 3.0
 ## Tecnologias
-- Java
+- Java, JDK 21
 ## Autor
-Nome do aluno
+Leandro
