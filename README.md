@@ -17,6 +17,6 @@ Menor ímpar: 1
 Soma: 15
 Média: 3.0
 ## Tecnologias usadas no projeto
-- Java, JDK 21
+- Java, JDK 21, Eclipse IDE
 ## Autor
-Leandro
+Leandro, 2 período de Informática
